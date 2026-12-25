@@ -34,6 +34,7 @@
 | 3-11 | 운영 피드백 7 | MERGED | | | | [문서](03-operations/11-feedback-7.md) |
 | 3-12 | 모바일 대응 | AI_PROPOSED | | 결과 검토: 운영 반영(25eb31e). 실기기에서 홈 화면 추가·로그인 유지·시트 확인 뒤 승인 | | [문서](03-operations/12-mobile.md) |
 | 3-13 | 서버 비용 절감 | IN_PROGRESS | | 구현: 첫 전체 배포 성공(2684d1a). 배포 계정의 VM 역할과 저장소 변수 DEPLOY_TARGET·GCP_ZONE 삭제 | 오너 할 일 | [문서](03-operations/13-serverless.md) |
+| 3-14 | 종이 근무표 가져오기 | AI_PROPOSED | | 계획 검토: 확정된 달을 덮어쓸 때 변경 기록(간호사 알림)을 남길지 결정 | 오너 판정 | [PR #26](https://github.com/bingoring/duty/pull/26) |
 
 ## 오너 할 일
 
